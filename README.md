@@ -1,6 +1,6 @@
 # Academic_Status_T3
 Dự đoán Trạng thái Học vụ Sinh viên (Academic Status Prediction)
-Dự án này xây dựng một hệ thống học máy (Machine Learning) để phân loại trạng thái học tập của sinh viên dựa trên dữ liệu giáo dục thực tế. Mô hình giải quyết các thách thức về dữ liệu nhiễu, teencode tiếng Việt và mất cân bằng lớp để đạt mục tiêu Macro F1-score ≈ 0.87920.
+Dự án này xây dựng một hệ thống học máy (Machine Learning) để phân loại trạng thái học tập của sinh viên dựa trên dữ liệu giáo dục thực tế. Mô hình giải quyết các thách thức về dữ liệu nhiễu, teencode tiếng Việt và mất cân bằng lớp 
 
 📌 Tổng quan Bài toán
 Phân loại sinh viên vào 3 nhóm mục tiêu:
